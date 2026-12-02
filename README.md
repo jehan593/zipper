@@ -33,15 +33,14 @@ Install JDK 17 and Android SDK 35. Set the SDK location in a `local.properties` 
 sdk.dir=/path/to/android-sdk
 ```
 
-Build a release APK:
+Build a debug APK:
 
 ```sh
-./gradlew assembleRelease
+./gradlew assembleDebug
 ```
 
-On Windows, use `.\gradlew.bat assembleRelease`. The APK is saved to
-`app/build/outputs/apk/release/app-release.apk`.
-Use `assembleDebug` for a debug build.
+On Windows, use `.\gradlew.bat assembleDebug`. The APK is saved to
+`app/build/outputs/apk/debug/app-debug.apk`.
 
 ## Development
 
